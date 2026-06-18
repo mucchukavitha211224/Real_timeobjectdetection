@@ -1,4 +1,4 @@
-# 🚀 Real-Time LiDAR and Camera Fusion for Intelligent Object Detection
+# 🚀 Real-Time Object Detection Using LiDAR and Camera Fusion
 
 A real-time perception system that combines **YOLOv8-based object detection** with **LiDAR sensor fusion** to improve environmental awareness for autonomous driving and robotic applications. The system estimates object distances, visualizes a Bird's Eye View (BEV) radar, and provides an interactive Heads-Up Display (HUD) with collision alerts and real-time analytics.
 
