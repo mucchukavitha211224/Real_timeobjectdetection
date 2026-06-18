@@ -158,28 +158,26 @@ python lidar_camera_fusion_realtime.py --record output.mp4
 
 ## 📸 Results
 <img width="1600" height="787" alt="WhatsApp Image 2026-06-18 at 2 31 03 PM (2)" src="https://github.com/user-attachments/assets/5b09605b-9962-4161-8def-f2c5f0e55a14" />
-
-
-
-
-
 ---
 
 ### Bird's Eye View (BEV)
 
-> *Insert your project screenshot here*
+> <img width="1600" height="787" alt="WhatsApp Image 2026-06-18 at 2 31 04 PM" src="https://github.com/user-attachments/assets/38d1b8b0-8b34-4ee2-9e7d-dc6049e46e4b" />
+
 
 ---
 
 ### Sensor Fusion Visualization
 
-> *Insert your project screenshot here*
+> <img width="1600" height="787" alt="WhatsApp Image 2026-06-18 at 2 31 03 PM (3)" src="https://github.com/user-attachments/assets/e4d7dd84-0b14-48cd-87a4-2e826a1be0f3" />
+
 
 ---
 
 ### Collision Warning Dashboard
 
-> *Insert your project screenshot here*
+> <img width="1600" height="850" alt="WhatsApp Image 2026-06-18 at 2 31 04 PM (1)" src="https://github.com/user-attachments/assets/4dbfc75f-5539-4724-9438-b175bd46aa2f" />
+
 
 
 ## 👩‍💻 Author
