@@ -157,7 +157,8 @@ python lidar_camera_fusion_realtime.py --record output.mp4
 ---
 
 ## 📸 Results
-<img width="1600" height="787" alt="WhatsApp Image 2026-06-18 at 2 31 03 PM (2)" src="https://github.com/user-attachments/assets/5b09605b-9962-4161-8def-f2c5f0e55a14" />
+<img width="1600" height="787" alt="WhatsApp Image 2026-06-18 at 2 31 03 PM" src="https://github.com/user-attachments/assets/f3809de6-1091-4bc5-89aa-18ea61bdbd05" />
+
 ---
 
 ### Bird's Eye View (BEV)
